@@ -26,14 +26,13 @@ two workspaces are installed on demand:
 
 ## Removing one
 
-Archive the workspace through Paseo (`mcp__paseo__archive_workspace`); its teardown prunes the
-worktree's lumen index. Archiving leaves the branch behind:
+Archive the workspace through Paseo (`mcp__paseo__archive_workspace`). Archiving leaves the branch
+behind:
 
 ```bash
 git branch -d <branch>                            # -D if the branch was squash-merged
 ```
 
-A worktree removed any other way leaves its lumen index orphaned — run `scripts/lumen-prune.sh`.
 Deleting a branch that is **not** checked out anywhere is safe and needs no ceremony.
 
 ## Gotchas — all of these have actually bitten us

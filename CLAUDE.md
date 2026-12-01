@@ -27,7 +27,7 @@ These are declared preferences; they override the superpowers skills' defaults.
   decides what release-please releases. Doc-only PRs carry `[no ci]` at the end of the PR title
   **only** — never in a branch commit, which would skip the required PR check and block the merge.
   Archive the worktree through Paseo, then delete the merged branch (`git branch -D` — squash merges
-  leave it "unmerged"). Worktrees removed any other way: run `scripts/lumen-prune.sh` afterwards.
+  leave it "unmerged").
 - **Specs** go in `dev/specs/YYYY-MM-DD-<feature>.md` (`docs/` is the published site), committed as
   `docs:` on the feature branch.
 - **Plans** and other agent workflow artifacts **never** get committed into the tree.

@@ -1,7 +1,6 @@
 {
   "worktree": {
-    "setup": "(cd app && npm ci) && (cd ui && npm ci) && cp \"$PASEO_SOURCE_CHECKOUT_PATH/.env\" .env",
-    "teardown": "scripts/lumen-prune.sh \"$PASEO_WORKTREE_PATH\" || true"
+    "setup": "(cd app && npm ci) && (cd ui && npm ci) && cp \"$PASEO_SOURCE_CHECKOUT_PATH/.env\" .env"
   },
   "scripts": {
     "test": { "command": "(cd app && npm test) && (cd ui && npm test)" }
